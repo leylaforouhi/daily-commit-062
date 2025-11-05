@@ -1,4 +1,4 @@
-def square_root(number):
+def square_root(numbe):
     return number ** 0.5
 
 if __name__ == "__main__":
